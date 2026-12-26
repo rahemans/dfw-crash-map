@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://dfw-crash-map-ujqh4w6674qx5pszdlthdb.streamlit.app/">Live dashboard</a>
-  · <a href="https://github.com/rahemans/dfw-crash-map">Source code</a>
 </p>
 
 ![DFW Crash Map dashboard showing crash locations across Dallas and Fort Worth](assets/crash-pointmap.png)
